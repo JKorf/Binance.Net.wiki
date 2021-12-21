@@ -1,4 +1,4 @@
-There are a decent amount of breaking changes when moving from version 2.x.x to version 3.x.x. Although the interface has changed, the available endpoints/information have not, so there should be no need to completely rewrite your program.
+There are a decent amount of breaking changes when moving from version 7.x.x to version 8.x.x. Although the interface has changed, the available endpoints/information have not, so there should be no need to completely rewrite your program.
 Most endpoints are now available under a slightly different name or path, and most data models have remained the same, barring a few renames.
 In this document most changes will be described. If you have any other questions or issues when updating, feel free to open an issue.
 
@@ -48,12 +48,14 @@ var binanceClient = new BinanceClient(new BinanceClientOptions
 
 ### Client structure
 Version 8 restructured the rest clients into 4 parts: `GeneralApi`, `SpotApi`, `UsdFuturesApi` and `CoinFuturesApi`. This structure is chosen to make it more clear where what part of the API is found. This new structure is in line with the client structures of other `CryptoExchange.Net` implemenetations. More info on this [here](https://github.com/Jkorf/CryptoExchange.Net/wiki/Clients).
-The socket client is also split into `SpotStreams`, `UsdFuturesStreams` and `CoinFuturesStreams`. This restructuring means all library calls will have changed, though most will only need to add `[Api].[Topic].XXX`/`[Stream].XXX`:
+The socket client is also split into `SpotStreams`, `UsdFuturesStreams` and `CoinFuturesStreams`. This restructuring means all library calls will have changed, though most will only need to change the path:
 
 *V7*
 ````C#
 var balances = await binanceClient.General.GetAccountInfoAsync();
 var withdrawals = await binanceClient.WithdrawDeposit.GetWithdrawalHistoryAsync();
+
+var subAccountBalances = await binanceClient.SubAccount.GetSubAccountAssetsAsync();
 
 var positionInfoUsd = await binanceClient.FuturesUsdt.GetPositionInformationAsync();
 var positionInfoCoin = await binanceClient.FuturesCoin.GetPositionInformationAsync();
@@ -82,6 +84,8 @@ var subCoin = binanceSocketClient.FuturesCoin.SubscribeToSymbolTickerUpdatesAsyn
 var balances = await binanceClient.SpotApi.Account.GetAccountInfoAsync();
 var withdrawals = await binanceClient.SpotApi.Account.GetWithdrawalHistoryAsync();
 
+var subAccountBalances = await binanceClient.GeneralApi.SubAccount.GetSubAccountAssetsAsync();
+ 
 var positionInfoUsd = await binanceClient.UsdFuturesApi.Account.GetPositionInformationAsync();
 var positionInfoCoin = await binanceClient.CoinFuturesApi.Account.GetPositionInformationAsync();
 
@@ -109,13 +113,15 @@ Some names have been changed to a common definition. This includes where the nam
 |Old|New||
 |----|---|---|
 |`Coin`|`Asset`|`GetUserCoinsAsync()` -> `GetUserAssetsAsync()`|
-|`Open/High/Low/Close`|`OpenPrice/HighPrice/LowPrice/ClosePrice`||
-|`BidPrice`/`AskPrice`/`BidQuantity`/`AskQuantity`|`BestBidPrice`/`BestAskPrice`/`BestBidQuantity`/`BestAskQuantity`||
+|`Open`/`High`/`Low`/`Close`|`OpenPrice`/`HighPrice`/`LowPrice`/`ClosePrice`||
+|`BidPrice`/`AskPrice`/ `BidQuantity`/`AskQuantity`|`BestBidPrice`/`BestAskPrice`/ `BestBidQuantity`/`BestAskQuantity`||
 |`Commission`|`Fee`||
 |`Amount`|`Quantity`||
+|`GoodTillCancel`|`GoodTillCanceled`|||
 
 Some names have slightly changed to be consistent across different libraries  
 `balance.Free` -> `balance.Available`  
 `order.OrderId` -> `order.Id`  
+
 
 

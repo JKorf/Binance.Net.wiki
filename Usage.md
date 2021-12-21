@@ -47,6 +47,46 @@ Make sure to read the [CryptoExchange.Net wiki](https://github.com/JKorf/CryptoE
 
 <Details>
 <Summary>
+<b>General API</b>
+
+</Summary>
+<BlockQuote>
+
+#### Subaccounts management
+````C#
+// Get sub account list
+var subAccountBalances = await binanceClient.GeneralApi.SubAccount.GetSubAccountsAsync();
+
+// Transfer 0.001m BTC from master account to a subaccount
+var transferResult = await binanceClient.GeneralApi.SubAccount.TransferSubAccountAsync(
+                    TransferAccountType.Spot, 
+                    TransferAccountType.UsdtFuture, 
+                    "BTC",
+                    0.001m,
+                    toEmail: "test@test.com");
+````
+
+#### Futures collateral
+````C#
+// Add collateral
+var result = await binanceClient.GeneralApi.Futures.AdjustCrossCollateralLoanToValueAsync("BTC", "BUSD", 1, AdjustRateDirection.Additional);
+
+// Get transfer history
+var transferHistory = await binanceClient.GeneralApi.Futures.GetFuturesTransferHistoryAsync("BTC", DateTime.UtcNow.AddDays(-10));
+````
+
+#### Mining
+````C#
+// Get mining info
+var result = await binanceClient.GeneralApi.Mining.GetMiningCoinListAsync();
+````
+
+
+</BlockQuote>
+</Details>
+
+<Details>
+<Summary>
 <b>Spot API</b>
 
 </Summary>
@@ -68,8 +108,9 @@ var spotTradeHistoryData = await binanceClient.SpotApi.ExchangeData.GetTradeHist
 ````
 
 #### Requesting balances
+Account info includes a list of balances
 ````C#
-var spotSymbolData = await binanceClient.SpotApi.Account.GetAccountInfoAsync();
+var spotAccountInfo = await binanceClient.SpotApi.Account.GetAccountInfoAsync();
 ````
 #### Placing order
 ````C#
