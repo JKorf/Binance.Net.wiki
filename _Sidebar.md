@@ -1,6 +1,10 @@
+[FAQ](https://github.com/JKorf/Binance.Net/wiki/FAQ)  
+
 [Home](https://github.com/JKorf/Binance.Net/wiki/Home)  
 
 [MigrationGuide](https://github.com/JKorf/Binance.Net/wiki/MigrationGuide)  
+
+[Timestamping](https://github.com/JKorf/Binance.Net/wiki/Timestamping)  
 
 [Usage](https://github.com/JKorf/Binance.Net/wiki/Usage)  
 
