@@ -1,3 +1,5 @@
+### IBinanceClientSpotApi
+`BinanceClient > SpotApi `  
 *[generated documentation]*  
 *Binance Spot API endpoints*
   

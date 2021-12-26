@@ -1,3 +1,5 @@
+### IBinanceClientUsdFuturesApiAccount
+`BinanceClient > UsdFuturesApi > Account`  
 *[generated documentation]*  
 *Binance USD-M futures account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   

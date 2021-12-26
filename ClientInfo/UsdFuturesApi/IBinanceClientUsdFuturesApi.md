@@ -1,3 +1,5 @@
+### IBinanceClientUsdFuturesApi
+`BinanceClient > UsdFuturesApi `  
 *[generated documentation]*  
 *Binance USD futures API endpoints*
   

@@ -1,3 +1,5 @@
+### IBinanceClientGeneralApiBrokerage
+`BinanceClient > GeneralApi > Brokerage`  
 *[generated documentation]*  
 *Binance brokerage endpoints.*
   

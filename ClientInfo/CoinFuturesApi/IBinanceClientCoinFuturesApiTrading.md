@@ -1,3 +1,5 @@
+### IBinanceClientCoinFuturesApiTrading
+`BinanceClient > CoinFuturesApi > Trading`  
 *[generated documentation]*  
 *Binance COIN-M futures trading endpoints, placing and mananging orders.*
   

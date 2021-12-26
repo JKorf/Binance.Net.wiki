@@ -1,3 +1,5 @@
+### IBinanceClientCoinFuturesApiExchangeData
+`BinanceClient > CoinFuturesApi > ExchangeData`  
 *[generated documentation]*  
 *Binance COIN-M futures exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   

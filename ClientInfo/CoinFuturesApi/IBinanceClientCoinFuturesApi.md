@@ -1,3 +1,5 @@
+### IBinanceClientCoinFuturesApi
+`BinanceClient > CoinFuturesApi `  
 *[generated documentation]*  
 *Binance Coin futures API endpoints*
   

@@ -1,3 +1,5 @@
+### IBinanceClientCoinFuturesApiAccount
+`BinanceClient > CoinFuturesApi > Account`  
 *[generated documentation]*  
 *Binance COIN-M futures account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   

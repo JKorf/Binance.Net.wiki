@@ -1,3 +1,5 @@
+### IBinanceSocketClientCoinFuturesStreams
+`BinanceClient > CoinFuturesApi > CoinFuturesStreams`  
 *[generated documentation]*  
 *Binance Coin futures streams*
   

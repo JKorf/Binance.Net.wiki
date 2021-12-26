@@ -1,3 +1,5 @@
+### IBinanceSocketClientUsdFuturesStreams
+`BinanceClient > UsdFuturesApi > UsdFuturesStreams`  
 *[generated documentation]*  
 *Binance USD futures streams*
   
