@@ -1,6 +1,5 @@
-### IBinanceClientSpotApiAccount
-`BinanceClient > SpotApi > Account`  
 *[generated documentation]*  
+`BinanceClient > SpotApi > Account`  
 *Binance Spot account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 

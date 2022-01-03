@@ -1,6 +1,5 @@
-### IBinanceClientGeneralApiMining
-`BinanceClient > GeneralApi > Mining`  
 *[generated documentation]*  
+`BinanceClient > GeneralApi > Mining`  
 *Binance Spot Mining endpoints*
   
 

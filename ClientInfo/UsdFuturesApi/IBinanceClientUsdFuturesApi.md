@@ -1,11 +1,13 @@
-### IBinanceClientUsdFuturesApi
-`BinanceClient > UsdFuturesApi `  
 *[generated documentation]*  
+`BinanceClient > UsdFuturesApi `  
 *Binance USD futures API endpoints*
   
 ***
 *Endpoints related to account settings, info or actions*  
 **[IBinanceClientUsdFuturesApiAccount](https://github.com/JKorf/Binance.Net/wiki/IBinanceClientUsdFuturesApiAccount) Account { get; }**  
+***
+*Get the IFuturesClient for this client. This is a common interface which allows for some basic operations without knowing any details of the exchange.*  
+**IFuturesClient ComonFuturesClient { get; }**  
 ***
 *Endpoints related to retrieving market data*  
 **[IBinanceClientUsdFuturesApiExchangeData](https://github.com/JKorf/Binance.Net/wiki/IBinanceClientUsdFuturesApiExchangeData) ExchangeData { get; }**  

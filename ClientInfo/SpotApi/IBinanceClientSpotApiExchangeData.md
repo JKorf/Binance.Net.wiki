@@ -1,6 +1,5 @@
-### IBinanceClientSpotApiExchangeData
-`BinanceClient > SpotApi > ExchangeData`  
 *[generated documentation]*  
+`BinanceClient > SpotApi > ExchangeData`  
 *Binance Spot exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
 

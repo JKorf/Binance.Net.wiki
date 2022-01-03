@@ -1,6 +1,5 @@
-### IBinanceClientGeneralApi
-`BinanceClient > GeneralApi `  
 *[generated documentation]*  
+`BinanceClient > GeneralApi `  
 *Binance general API endpoints*
   
 ***

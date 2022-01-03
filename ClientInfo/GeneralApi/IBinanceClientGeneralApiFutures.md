@@ -1,6 +1,5 @@
-### IBinanceClientGeneralApiFutures
-`BinanceClient > GeneralApi > Futures`  
 *[generated documentation]*  
+`BinanceClient > GeneralApi > Futures`  
 *Binance futures interaction endpoints*
   
 

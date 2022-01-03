@@ -1,6 +1,5 @@
-### IBinanceClientUsdFuturesApiExchangeData
-`BinanceClient > UsdFuturesApi > ExchangeData`  
 *[generated documentation]*  
+`BinanceClient > UsdFuturesApi > ExchangeData`  
 *Binance USD-M futures exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
 

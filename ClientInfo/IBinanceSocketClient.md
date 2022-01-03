@@ -1,4 +1,3 @@
-### IBinanceSocketClient
 *[generated documentation]*  
 *Client for accessing the Binance websocket API*
   

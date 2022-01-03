@@ -1,6 +1,5 @@
-### IBinanceClientUsdFuturesApiTrading
-`BinanceClient > UsdFuturesApi > Trading`  
 *[generated documentation]*  
+`BinanceClient > UsdFuturesApi > Trading`  
 *Binance USD-M futures trading endpoints, placing and mananging orders.*
   
 

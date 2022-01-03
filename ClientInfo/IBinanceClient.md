@@ -1,4 +1,3 @@
-### IBinanceClient
 *[generated documentation]*  
 *Client for accessing the Binance Rest API.*
   

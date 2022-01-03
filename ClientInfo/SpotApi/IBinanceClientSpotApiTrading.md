@@ -1,6 +1,5 @@
-### IBinanceClientSpotApiTrading
-`BinanceClient > SpotApi > Trading`  
 *[generated documentation]*  
+`BinanceClient > SpotApi > Trading`  
 *Binance Spot trading endpoints, placing and mananging orders.*
   
 

@@ -1,6 +1,5 @@
-### IBinanceSocketClientSpotStreams
-`BinanceClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
+`BinanceClient > SpotApi > SpotStreams`  
 *Binance Spot streams*
   
 

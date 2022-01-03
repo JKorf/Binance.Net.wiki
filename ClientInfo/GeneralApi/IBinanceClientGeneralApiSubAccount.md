@@ -1,6 +1,5 @@
-### IBinanceClientGeneralApiSubAccount
-`BinanceClient > GeneralApi > SubAccount`  
 *[generated documentation]*  
+`BinanceClient > GeneralApi > SubAccount`  
 *Binance Spot Subaccount endpoints*
   
 

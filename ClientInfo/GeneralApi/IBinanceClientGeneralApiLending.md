@@ -1,6 +1,5 @@
-### IBinanceClientGeneralApiLending
-`BinanceClient > GeneralApi > Lending`  
 *[generated documentation]*  
+`BinanceClient > GeneralApi > Lending`  
 *Binance Spot Lending/Savings endpoints*
   
 
