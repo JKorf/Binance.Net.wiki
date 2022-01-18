@@ -245,12 +245,18 @@ var orderData = await binanceClient.UsdFuturesApi.Trading.PlaceOrderAsync(
 // Place a stop loss order, place a limit order of 0.001 BTC at 39000USDT each when the last trade price drops below 40000USDT
 var orderData =  await binanceClient.UsdFuturesApi.Trading.PlaceOrderAsync(
                 "BTCUSDT",
-                Binance.Net.Enums.OrderSide.Buy,
-                Binance.Net.Enums.OrderType.Stop,
+                OrderSide.Buy,
+                OrderType.Stop,
                 0.001m,
                 39000,
-                timeInForce: Binance.Net.Enums.TimeInForce.GoodTillCanceled,
+                timeInForce: TimeInForce.GoodTillCanceled,
                 stopPrice: 40000);
+				
+// Place a buy market order and set TakeProfit/StopLoss for the position ( result checking omitted )
+var openPositionResult = await binanceClient.UsdFuturesApi.Trading.PlaceOrderAsync("BTCUSDT", OrderSide.Buy, OrderType.Market, 0.001m);
+var stopLossResult = await binanceClient.UsdFuturesApi.Trading.PlaceOrderAsync("BTCUSDT", OrderSide.Sell, OrderType.StopMarket, quantity: null, closePosition: true, stopPrice: 40000);
+var takeProfitResult = await binanceClient.UsdFuturesApi.Trading.PlaceOrderAsync("BTCUSDT", OrderSide.Sell, OrderType.TakeProfitMarket, quantity: null, closePosition: true, stopPrice: 43000);
+
 ````
 
 #### Requesting a specific order
